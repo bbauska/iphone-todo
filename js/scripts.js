@@ -8,17 +8,38 @@ const themeToggle = document.getElementById("theme-toggle");
 const defaultTasks = [
   {
   id: 1,
-  text: "Create a Pen",
+  text: "Use sponge &amp; cream",
   completed: false,
   progress: 0,
-  dueDate: "2024-09-30"
+  dueDate: "2027-10-11"
   },
   {
   id: 2,
-  text: "Go for a walk",
+  text: "Daily Run, Jog, or walk - 1 mile",
   completed: false,
   progress: 10,
-  dueDate: "2024-12-31"
+  dueDate: "2027-10-11"
+  },
+  {
+  id: 3,
+  text: "Brush teeth 5 min's - 2 times/day",
+  completed: false,
+  progress: 10,
+  dueDate: "2027-10-11"
+  },
+  {
+  id: 4,
+  text: "Create videos for Silus Gaming World",
+  completed: false,
+  progress: 10,
+  dueDate: "2027-10-11"
+  },
+  {
+  id: 5,
+  text: "Videos for Silus Squad Members",
+  completed: false,
+  progress: 10,
+  dueDate: "2027-10-11"
   }
 ];
 
