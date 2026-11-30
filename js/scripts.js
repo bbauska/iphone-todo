@@ -1,4 +1,4 @@
-/* ./js/scripts.js of iPhone-todo for iphone-todo.bauska.org */
+/* ./js/scripts.js of iPhone-todo for sgw-todo.bauska.org */
 const taskForm = document.getElementById("task-form");
 const taskInput = document.getElementById("task-input");
 const taskList = document.getElementById("task-list");
@@ -44,7 +44,7 @@ const defaultTasks = [
 ];
 
 let tasks = [...defaultTasks];
-let nextId = 3;
+let nextId = 6;
 
 function saveTasks() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
